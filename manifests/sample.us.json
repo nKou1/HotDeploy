@@ -1,0 +1,20 @@
+{
+  "id": "Vendor.FIB.US",
+  "iface": "IPriceProvider:v1",
+  "version": "1.0.0",
+  "assembly": "src/Plugins/Sample.US/bin/Release/net8.0/Sample.US.dll",
+  "type": "Sample.US.PriceProviderUS",
+  "capabilities": [
+    "quote",
+    "convert"
+  ],
+  "country": "US",
+  "config": {
+    "currency": "USD",
+    "vat": 0.0,
+    "rate": 1.0
+  },
+  "sha256": "sha256:1eb5f35001a0895cff474614c6b13ac1847500ba827374761397bf6d2a6db802",
+  "sig": "fc8X6D0pWH4/dx04O9EQkSZhez\u002BALTs7AaxqlunG\u002BMIrzxFs/JEfqfVyoZkQpZh5Mv3hHONI5PlmoAymxw2Q6w==",
+  "kid": "demo-ecdsa-p256-1"
+}

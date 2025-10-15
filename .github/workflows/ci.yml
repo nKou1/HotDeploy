@@ -1,0 +1,15 @@
+
+name: ci
+on: [push, pull_request]
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '8.0.x'
+      - run: dotnet build src/Abstractions/Abstractions.csproj -c Release
+      - run: dotnet build src/Plugins/Sample.US/Sample.US.csproj -c Release
+      - run: dotnet build src/Plugins/Sample.CN/Sample.CN.csproj -c Release
+      - run: dotnet build src/Host/Host.csproj -c Release

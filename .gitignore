@@ -1,0 +1,44 @@
+﻿# Build outputs
+bin/
+obj/
+out/
+artifacts/
+TestResults/
+
+# User-specific
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# JetBrains Rider/IDEA
+.idea/
+*.iml
+
+# VS Code
+.vscode/
+
+# OS-specific
+.DS_Store
+Thumbs.db
+
+# Packages
+packages/
+*.nupkg
+*.snupkg
+
+# Logs
+*.log
+logs/
+
+# Tooling caches
+.nuget/
+.visualstudio/
+
+# Local settings
+*.DotSettings.user
+
+# Keys (例: デモ鍵は必要に応じて取り扱い)
+keys/
+truststore/*.pem
+!truststore/README.md
